@@ -1,9 +1,9 @@
 {
-  "name": '/mustofa-distributor-kimia/',
+  "name": "MKJ Management System — Mustofa Kimia Jaya",
   "short_name": "MKJ App",
   "description": "Sistem Operasional, Stok Bahan Kimia, Faktur, Surat Jalan, Proyek & Neraca Mustofa Kimia Jaya",
-  "start_url": '/mustofa-distributor-kimia/',
-  "scope": '/mustofa-distributor-kimia/',
+  "start_url": "/mustofa-distributor-kimia/",
+  "scope": "/mustofa-distributor-kimia/",
   "display": "standalone",
   "background_color": "#0f172a",
   "theme_color": "#0d9488",
